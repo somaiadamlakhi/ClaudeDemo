@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">ClaudeDemo</string>
+
+    <!-- List screen -->
+    <string name="list_title">To-Do</string>
+    <string name="list_empty">No to-dos yet. Tap + to add one.</string>
+    <string name="cd_new_todo">New to-do</string>
+    <string name="cd_select_to_delete">Select to delete</string>
+    <string name="cd_change_language">Change language</string>
+    <string name="language_dialog_title">Language</string>
+    <string name="language_system_default">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+    <string name="cd_cancel_selection">Cancel selection</string>
+    <string name="cd_select_all">Select all</string>
+    <string name="cd_delete_selected">Delete selected</string>
+    <string name="cd_drag_to_reorder">Drag to reorder</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="untitled">(untitled)</string>
+
+    <!-- Details screen -->
+    <string name="details_title">Edit</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_save">Save</string>
+    <string name="cd_delete">Delete</string>
+    <string name="field_title">Title</string>
+    <string name="field_description">Description</string>
+    <string name="field_priority">Priority</string>
+    <string name="field_due_date">Due date</string>
+    <string name="set_due_date">Set due date</string>
+    <string name="cd_clear_due_date">Clear due date</string>
+
+    <!-- Dialog -->
+    <string name="confirm_delete_one_title">Delete this to-do?</string>
+    <string name="confirm_delete_named">\"%1$s\" will be deleted. This can\'t be undone.</string>
+    <string name="confirm_delete_simple">This can\'t be undone.</string>
+    <string name="confirm_delete_from_details">This can\'t be undone from here.</string>
+    <string name="confirm_delete_count_title">Delete %1$d to-dos?</string>
+    <string name="confirm_delete_one_count_title">Delete 1 to-do?</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Priority -->
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+
+    <!-- Relative date -->
+    <string name="date_today">Today</string>
+    <string name="date_tomorrow">Tomorrow</string>
+    <string name="date_yesterday">Yesterday</string>
+    <string name="date_in_days">in %1$dd</string>
+    <string name="date_days_ago">%1$dd ago</string>
+</resources>

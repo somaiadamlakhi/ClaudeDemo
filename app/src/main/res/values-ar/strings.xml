@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">ClaudeDemo</string>
+
+    <!-- List screen -->
+    <string name="list_title">المهام</string>
+    <string name="list_empty">لا توجد مهام بعد. اضغط + لإضافة واحدة.</string>
+    <string name="cd_new_todo">مهمة جديدة</string>
+    <string name="cd_select_to_delete">تحديد للحذف</string>
+    <string name="cd_change_language">تغيير اللغة</string>
+    <string name="language_dialog_title">اللغة</string>
+    <string name="language_system_default">افتراضي النظام</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+    <string name="cd_cancel_selection">إلغاء التحديد</string>
+    <string name="cd_select_all">تحديد الكل</string>
+    <string name="cd_delete_selected">حذف المحدد</string>
+    <string name="cd_drag_to_reorder">اسحب لإعادة الترتيب</string>
+    <string name="selected_count">تم تحديد %1$d</string>
+    <string name="untitled">(بدون عنوان)</string>
+
+    <!-- Details screen -->
+    <string name="details_title">تعديل</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_save">حفظ</string>
+    <string name="cd_delete">حذف</string>
+    <string name="field_title">العنوان</string>
+    <string name="field_description">الوصف</string>
+    <string name="field_priority">الأولوية</string>
+    <string name="field_due_date">تاريخ الاستحقاق</string>
+    <string name="set_due_date">تعيين تاريخ الاستحقاق</string>
+    <string name="cd_clear_due_date">مسح تاريخ الاستحقاق</string>
+
+    <!-- Dialog -->
+    <string name="confirm_delete_one_title">حذف هذه المهمة؟</string>
+    <string name="confirm_delete_named">سيتم حذف \"%1$s\". لا يمكن التراجع عن هذا.</string>
+    <string name="confirm_delete_simple">لا يمكن التراجع عن هذا.</string>
+    <string name="confirm_delete_from_details">لا يمكن التراجع عن هذا من هنا.</string>
+    <string name="confirm_delete_count_title">حذف %1$d مهام؟</string>
+    <string name="confirm_delete_one_count_title">حذف مهمة واحدة؟</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_ok">موافق</string>
+
+    <!-- Priority -->
+    <string name="priority_low">منخفضة</string>
+    <string name="priority_medium">متوسطة</string>
+    <string name="priority_high">عالية</string>
+
+    <!-- Relative date -->
+    <string name="date_today">اليوم</string>
+    <string name="date_tomorrow">غداً</string>
+    <string name="date_yesterday">أمس</string>
+    <string name="date_in_days">خلال %1$d أيام</string>
+    <string name="date_days_ago">قبل %1$d أيام</string>
+</resources>
